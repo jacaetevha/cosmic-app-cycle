@@ -550,8 +550,8 @@ impl KeyboardHandler for App {
     fn press_key(&mut self, _: &Connection, _: &QueueHandle<Self>, _: &wl_keyboard::WlKeyboard, _: u32, ev: KeyEvent) {
         log(&format!("press {:?}", ev.keysym));
         match ev.keysym {
-            Keysym::grave | Keysym::Tab | Keysym::Right | Keysym::Down => self.key_step(true),
-            Keysym::asciitilde | Keysym::ISO_Left_Tab | Keysym::Left | Keysym::Up => self.key_step(false),
+            Keysym::grave => self.key_step(true),
+            Keysym::asciitilde => self.key_step(false),
             Keysym::Escape => self.done = Some(false),
             Keysym::Return | Keysym::KP_Enter => self.done = Some(true),
             _ => {}

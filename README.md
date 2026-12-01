@@ -61,7 +61,7 @@ COSMIC picks up the change right away. You can also add the shortcuts under Sett
 - **Finding windows:** [`ext_foreign_toplevel_list_v1`](https://wayland.app/protocols/ext-foreign-toplevel-list-v1) lists the open windows with their app IDs and titles. `zcosmic_toplevel_info_v1` reports which window is focused or minimized. cosmic-comp sends that state on its next refresh rather than right away, so the program waits up to about 100 ms for it.
 - **Switching:** `zcosmic_toplevel_manager_v1` activates the chosen window, un-minimizing it first if needed.
 - **The popup:** a `wlr-layer-shell` overlay surface with exclusive keyboard focus, so it can see when Alt is released. It is drawn in software into an shm buffer, with text from [fontdue](https://github.com/mooman219/fontdue) using the system `sans` font (via `fc-match`).
-- **Repeat presses:** COSMIC handles global shortcuts itself, so each further <kbd>`</kbd> press starts a new process. The first process listens on an abstract unix socket (`cosmic-app-cycle-$UID`). Later processes send it `next` or `prev` and exit. If the same press also reaches the popup as a key event, a 120 ms guard ignores the duplicate.
+- **Repeat presses:** COSMIC handles global shortcuts itself, so each further ``<kbd>`</kbd>`` press starts a new process. The first process listens on an abstract unix socket (`cosmic-app-cycle-$UID`). Later processes send it `next` or `prev` and exit. If the same press also reaches the popup as a key event, a 120 ms guard ignores the duplicate.
 
 ## Limitations
 

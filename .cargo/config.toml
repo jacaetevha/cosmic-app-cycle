@@ -1,0 +1,2 @@
+[env]
+PKG_CONFIG_PATH = { value = ".build/lib/pkgconfig", relative = true }

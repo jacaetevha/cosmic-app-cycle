@@ -6,15 +6,12 @@ While you hold <kbd>Alt</kbd>, a popup in the middle of the screen lists the app
 
 ## Usage
 
-| Keys | Action |
+| Shortcut | Action |
 |---|---|
-| <kbd>Alt</kbd>+<kbd>`</kbd> | Open the switcher and select the next window of the focused app |
-| <kbd>`</kbd>, <kbd>Tab</kbd>, <kbd>→</kbd>, <kbd>↓</kbd> (Alt held) | Next window |
-| <kbd>Shift</kbd>+<kbd>`</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd>, <kbd>←</kbd>, <kbd>↑</kbd> (Alt held) | Previous window |
-| Release <kbd>Alt</kbd> / <kbd>Enter</kbd> | Switch to the selected window |
-| <kbd>Esc</kbd> | Close the popup without switching |
+| <kbd>Alt</kbd>+<kbd>`</kbd> | Next window of the focused app |
+| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>`</kbd> | Previous window of the focused app |
 
-A quick tap of <kbd>Alt</kbd>+<kbd>`</kbd> switches straight to the next window. If the app has only one window, nothing happens.
+Keep holding <kbd>Alt</kbd> and press <kbd>`</kbd> again to move through the list. Let go of <kbd>Alt</kbd> to switch, or press <kbd>Esc</kbd> to close the popup without switching. If the app has only one window, nothing happens.
 
 ```
 cosmic-app-cycle          # step forward
